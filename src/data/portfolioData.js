@@ -11,7 +11,7 @@ export const personalInfo = {
   linkedin: "https://linkedin.com/in/dileep-prasanth-n-y",
   leetcode: "https://leetcode.com/u/Dileep710/",
   portfolio: "https://dileep710.github.io/Portfolio/",
-  resumePdf: "./Resume.pdf",
+  resumePdf: "./Dileep Prasanth N Y.pdf",
   status: "Java Full Stack Intern @ Fox Three Technologies | Open for Roles"
 };
 
